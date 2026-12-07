@@ -37,14 +37,11 @@ Android·웹 개발 경험을 바탕으로 화면과 API가 기획한 흐름대�
 ## 메인 프로젝트
 
 <table>
+<tbody>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ficstory/iboshow">이보쇼</a></h3>
+      <h3><a href="https://github.com/Ficstory/iboshow"><img src="assets/projects/iboshow.png" height="32" align="absmiddle" alt="">&nbsp;이보쇼</a></h3>
       <p><strong>매장에서 쓰는 AI 쇼핑 도우미</strong><br>고객 조사 · 서비스 기획 · Android 구현</p>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-      </p>
       <ul>
         <li>장보기 설문 150건을 분석해, 고른 상품에 대해 바로 질문하고 어울리는 상품을 추천받는 시제품을 만들었습니다.</li>
         <li>신세계 FNDA 2기 리테일 산업 프로젝트 팀 우수상</li>
@@ -55,13 +52,8 @@ Android·웹 개발 경험을 바탕으로 화면과 API가 기획한 흐름대�
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ficstory/j-os-portfolio">J-OS</a></h3>
+      <h3><a href="https://github.com/Ficstory/j-os-portfolio"><img src="assets/projects/j-os.svg" height="32" align="absmiddle" alt="">&nbsp;J-OS</a></h3>
       <p><strong>지난 결정을 기억하는 개인 AI 에이전트 팀</strong><br>개인 프로젝트 · 기획·개발·운영</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-      </p>
       <ul>
         <li>비서가 이전 대화와 문서에서 결정의 근거를 찾고, 역할별 에이전트가 같은 안건을 검토하도록 설계했습니다.</li>
         <li>답변에 쓰인 문서와 버전을 확인할 수 있습니다.</li>
@@ -72,15 +64,12 @@ Android·웹 개발 경험을 바탕으로 화면과 API가 기획한 흐름대�
       </p>
     </td>
   </tr>
+</tbody>
+<tbody>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ficstory/aekkim">애낌</a></h3>
+      <h3><a href="https://github.com/Ficstory/aekkim"><img src="assets/projects/aekkim.webp" height="32" align="absmiddle" alt="">&nbsp;애낌</a></h3>
       <p><strong>결제 내역에서 구독을 찾아 관리하는 앱</strong><br>팀장 · 요구사항 관리 · Android 개발</p>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-        <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
-      </p>
       <ul>
         <li>구독 후보를 확인·제외·등록하는 흐름을 구현하고, 후보 중복과 남은 결제 건수 표시를 고쳤습니다.</li>
         <li>SSAFY 특화프로젝트 팀 우수상</li>
@@ -91,13 +80,8 @@ Android·웹 개발 경험을 바탕으로 화면과 API가 기획한 흐름대�
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/busaneumgil/busaneumgil">부산이음길</a></h3>
+      <h3><a href="https://github.com/busaneumgil/busaneumgil"><img src="assets/projects/busan-eumgil.png" height="32" align="absmiddle" alt="">&nbsp;부산이음길</a></h3>
       <p><strong>보행약자의 이동 조건을 고려한 길안내</strong><br>기관 인터뷰 · 요구사항 정의 · Android 개발</p>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-        <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-        <img src="https://img.shields.io/badge/Kakao_Map-FFCD00?style=flat-square&logo=kakao&logoColor=black" alt="Kakao Map">
-      </p>
       <ul>
         <li>기관 두 곳을 인터뷰해 이동 조건을 정리하고 부산 강서구 경로를 지도와 음성으로 안내하도록 구현했습니다.</li>
         <li>글자 크기 설정과 승인된 제보의 지도 표시를 구현했습니다.</li>
@@ -108,6 +92,7 @@ Android·웹 개발 경험을 바탕으로 화면과 API가 기획한 흐름대�
       </p>
     </td>
   </tr>
+</tbody>
 </table>
 
 ## 서브 프로젝트
