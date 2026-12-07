@@ -9,7 +9,7 @@
 
 <br>
 
-<a href="https://ficstory.dev/pm/">
+<a href="https://ficstory.dev/PM/">
   <img src="https://img.shields.io/badge/PM_Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="PM Portfolio">
 </a>
 <a href="mailto:dlwo4367@gmail.com">
@@ -42,7 +42,7 @@
       <p><strong>매장에서 쓰는 AI 쇼핑 도우미</strong><br>고객 조사 · 서비스 기획 · Android 구현</p>
       <ul>
         <li>장보기 설문 150건을 분석해, 고른 상품에 대해 바로 질문하고 어울리는 상품을 추천받는 시제품을 만들었습니다.</li>
-        <li>신세계 FNDA 2기 리테일 산업 프로젝트 팀 우수상</li>
+        <li>FNDA 산업융합 프로젝트 우수상 · 2026.12 · 팀 수상</li>
       </ul>
       <p>
         <a href="https://ficstory.dev/PM/ibosho/"><img src="https://img.shields.io/badge/%EC%82%AC%EB%A1%80%20%EB%B3%B4%EA%B8%B0-2563EB?style=for-the-badge" alt="이보쇼 사례 보기" height="28"></a>&nbsp;
@@ -70,7 +70,7 @@
       <p><strong>결제 내역에서 구독을 찾아 관리하는 앱</strong><br>팀장 · 요구사항 관리 · Android 개발</p>
       <ul>
         <li>구독 후보를 확인·제외·등록하는 흐름을 구현하고, 후보 중복과 남은 결제 건수 표시를 고쳤습니다.</li>
-        <li>SSAFY 특화프로젝트 팀 우수상</li>
+        <li>SSAFY 특화 프로젝트 우수상 · 2026.03 · 팀 수상</li>
       </ul>
       <p>
         <a href="https://ficstory.dev/pm/aekkim/"><img src="https://img.shields.io/badge/%EC%82%AC%EB%A1%80%20%EB%B3%B4%EA%B8%B0-2563EB?style=for-the-badge" alt="애낌 사례 보기" height="28"></a>&nbsp;
@@ -129,7 +129,7 @@
 
 | 과정 | 기간 · 이수 | 배운 내용과 적용 |
 | --- | --- | --- |
-| 신세계 Future & Dream Academy(FNDA) 2기 · 부산대 과정 | 2026.09~2026.12 · 400시간 수료 | 리테일 데이터 분석과 고객 조사, 매장 경험 기획을 공부했습니다. 1차 프로젝트에서는 고래잇 세이프 카트를 제안했고, 2차에서는 이보쇼를 Android 시제품으로 만들었습니다. |
+| 신세계 퓨처앤드림아카데미(FNDA) 2기 · 부산대 과정 | 2026.09~2026.12 · 400시간 수료 | 시장조사와 고객조사를 바탕으로 리테일 현장 고객경험 개선 프로젝트를 수행했습니다. 1차 프로젝트에서는 고래잇 세이프 카트를 제안했고, 2차에서는 이보쇼를 Android 시제품으로 만들었습니다. |
 | 삼성청년SW·AI아카데미(SSAFY) | 2025.07~2026.06 · 1,628시간 수료 | 1학기에 코딩·알고리즘을 828시간, 2학기에 SW·AI 프로젝트를 800시간 이수했습니다. 팀 프로젝트에서 웹·Android 화면을 구현하고 API를 연동했습니다. |
 
 <details>
