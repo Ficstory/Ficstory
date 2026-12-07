@@ -34,92 +34,31 @@ Android·웹 개발 경험을 바탕으로 화면과 API가 기획한 흐름대�
 
 ---
 
-## Featured Work
+## 메인 프로젝트
 
-각 프로젝트의 **판단 배경과 개인 기여**는 PM 사례에, **명세와 구현 기록**은 저장소에 담았습니다.
+### [이보쇼](https://github.com/Ficstory/iboshow) · 매장에서 쓰는 AI 쇼핑 도우미
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ficstory/aekkim">애낌 (AEKKIM)</a></h3>
-      <p><strong>구독 후보 확인을 요구사항에서 화면까지 연결</strong></p>
-      <p>구독 관리 앱 · PM / 요구사항·화면명세 / Android</p>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-        <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
-      </p>
-      <ul>
-        <li>구독 후보 확인·제외와 수동 등록 흐름을 명세와 화면에 반영</li>
-        <li>중복 후보와 수동 확인 후 남은 결제 건수의 표시를 수정</li>
-        <li>요구사항·화면명세 갱신, Android MVP 구현 참여 · SSAFY 특화프로젝트 우수상(팀)</li>
-      </ul>
-      <p>
-        <a href="https://ficstory.dev/pm/aekkim/"><img src="https://img.shields.io/badge/PM%20%EC%82%AC%EB%A1%80%20%EB%B3%B4%EA%B8%B0-2563EB?style=for-the-badge" alt="PM 사례 보기" height="28"></a>&nbsp;
-        <a href="https://github.com/Ficstory/aekkim"><img src="https://img.shields.io/badge/GitHub%20%EC%A0%80%EC%9E%A5%EC%86%8C-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소" height="28"></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/busaneumgil/busaneumgil">부산이음길</a></h3>
-      <p><strong>이동 조건별 길안내의 명세와 구현 상태를 정리</strong></p>
-      <p>이동약자 길안내 앱 · 기획 문서 갱신 / Android</p>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-        <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-        <img src="https://img.shields.io/badge/Kakao_Map-FFCD00?style=flat-square&logo=kakao&logoColor=black" alt="Kakao Map">
-      </p>
-      <ul>
-        <li>제보 처리 상태와 사진 업로드 조건을 기획 문서에 반영</li>
-        <li>글자 크기 설정과 승인된 제보의 지도 표시를 구현</li>
-        <li>구현된 화면과 데이터·API의 추가 확인 항목을 요구사항명세서에 구분</li>
-      </ul>
-      <p>
-        <a href="https://ficstory.dev/pm/busan-eumgil/"><img src="https://img.shields.io/badge/PM%20%EC%82%AC%EB%A1%80%20%EB%B3%B4%EA%B8%B0-2563EB?style=for-the-badge" alt="PM 사례 보기" height="28"></a>&nbsp;
-        <a href="https://github.com/busaneumgil/busaneumgil"><img src="https://img.shields.io/badge/GitHub%20%EC%A0%80%EC%9E%A5%EC%86%8C-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소" height="28"></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ficstory/AI-Laugh-Detector-WebRTC">웃지마게임</a></h3>
-      <p><strong>168건의 설문 응답으로 친구 초대방을 우선</strong></p>
-      <p>실시간 화상 게임 · 7인 팀 PM / 설문·기능명세 / FE</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-        <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC">
-        <img src="https://img.shields.io/badge/OpenVidu-6B46C1?style=flat-square" alt="OpenVidu">
-      </p>
-      <ul>
-        <li>흥미·사용 의향·얼굴 노출 부담을 구분해 설문 설계·분석</li>
-        <li>분석 결과를 팀 논의에 반영해 친구 초대 중심의 MVP 우선순위 정리</li>
-        <li>기획·기능명세 작성과 초대방 생성·입장·대기 화면 구현</li>
-      </ul>
-      <p>
-        <a href="https://ficstory.dev/pm/smile-game/"><img src="https://img.shields.io/badge/PM%20%EC%82%AC%EB%A1%80%20%EB%B3%B4%EA%B8%B0-2563EB?style=for-the-badge" alt="PM 사례 보기" height="28"></a>&nbsp;
-        <a href="https://github.com/Ficstory/AI-Laugh-Detector-WebRTC"><img src="https://img.shields.io/badge/GitHub%20%EC%A0%80%EC%9E%A5%EC%86%8C-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소" height="28"></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Play-Pick/playpick">플레이픽 (PlayPick)</a></h3>
-      <p><strong>첫 추천에 필요한 취향 입력과 저장 흐름을 구현</strong></p>
-      <p>공연 추천 웹 서비스 · 2인 팀장 / 화면 설계 / FE</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
-        <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=pinia&logoColor=black" alt="Pinia">
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
-      </p>
-      <ul>
-        <li>관심·비선호·중립 응답을 구분하고 온보딩 완료 조건을 화면에 반영</li>
-        <li>응답 저장과 완료 요청을 처리한 뒤 추천 화면으로 연결</li>
-        <li>온보딩·마이페이지 API 연동, 화면 설계와 문서·발표 담당</li>
-      </ul>
-      <p>
-        <a href="https://ficstory.dev/pm/play-pick/"><img src="https://img.shields.io/badge/PM%20%EC%82%AC%EB%A1%80%20%EB%B3%B4%EA%B8%B0-2563EB?style=for-the-badge" alt="PM 사례 보기" height="28"></a>&nbsp;
-        <a href="https://github.com/Play-Pick/playpick"><img src="https://img.shields.io/badge/GitHub%20%EC%A0%80%EC%9E%A5%EC%86%8C-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소" height="28"></a>
-      </p>
-    </td>
-  </tr>
-</table>
+장보기 설문 150건을 분석하면서, 상품을 검색한 뒤에도 내 용도에 맞는지 판단하기 어렵다는 점에 주목했습니다. 이마트 앱을 위한 Android 시제품을 기획하고, 손에 든 상품의 바코드를 읽은 뒤 “이 면에 어울리는 소스는?”처럼 이어서 물을 수 있도록 구현했습니다. 신세계 FNDA 2기 리테일 산업 프로젝트에서 팀 우수상을 받았습니다. [기획 과정과 시제품](https://ficstory.dev/PM/ibosho/)
+
+### [J-OS](https://github.com/Ficstory/j-os-portfolio) · 개인 AI 에이전트 팀
+
+새 대화를 열 때마다 지난 결정과 자료를 다시 설명하는 수고를 줄이려고 만든 개인 업무 플랫폼입니다. 비서가 프로젝트별 문서와 대화 기록에서 근거를 찾고, 기획·개발 등 역할별 에이전트가 같은 안건을 검토하도록 설계했습니다. 문서를 수정한 뒤에도 답변이 어느 버전을 참조했는지 확인할 수 있습니다. [설계와 검증 사례](https://ficstory.dev/ax/jos/)
+
+### [애낌](https://github.com/Ficstory/aekkim) · 구독 관리 앱
+
+결제 내역에서 찾은 구독 후보를 사용자가 확인하고 매달 나가는 구독료를 관리하는 앱입니다. 팀장으로서 후보 확인·제외·수동 등록 조건을 화면 명세로 정리하고 Android 화면에 연결했습니다. 같은 후보가 중복으로 보이는 문제와 확인할 결제의 남은 건수 표시를 고쳤습니다. SSAFY 특화프로젝트에서 팀 우수상을 받았습니다. [구독 확인 흐름](https://ficstory.dev/pm/aekkim/)
+
+### [부산이음길](https://github.com/busaneumgil/busaneumgil) · 보행약자를 위한 길안내
+
+같은 길에서도 이용자마다 어떤 시설이 도움이 되고 어떤 시설이 장애물이 되는지 알아보기 위해 기관 두 곳을 인터뷰했습니다. 조사 내용을 부산 강서구 길안내 요구사항으로 정리하고, Android에서 경로를 지도에 표시하고 음성으로 안내하는 기능을 구현했습니다. [현장 인터뷰와 길안내 구현](https://ficstory.dev/pm/busan-eumgil/)
+
+## 서브 프로젝트
+
+| 프로젝트 | 맡은 일 |
+| --- | --- |
+| [웃지마게임](https://github.com/Ficstory/AI-Laugh-Detector-WebRTC) | 실시간 화상 웃음 참기 게임입니다. 설문 응답 168건에서 얼굴 공개 부담을 확인해 친구 초대방을 우선했고, 방 생성·입장·대기 화면을 구현했습니다. [기획 사례](https://ficstory.dev/pm/smile-game/) |
+| [플레이픽](https://github.com/Play-Pick/playpick) | 공연 추천 웹 서비스입니다. 2인 팀의 팀장으로 첫 추천에 필요한 취향 입력 화면을 설계하고, 관심·비선호 응답을 저장해 추천 화면으로 연결했습니다. [온보딩 설계](https://ficstory.dev/pm/play-pick/) |
+| [부산대 알리미](https://ficstory.dev/til/future-dream/?entry=pnu-slack-notifier) | FNDA 교육생 34명에게 학생회관 점심 메뉴와 수업일 입·퇴실 시간을 Slack DM으로 알리는 봇을 만들고 운영했습니다. 예약 발송을 n8n으로 옮기고, 퇴실 시간이 지난 뒤 알림이 발송되던 문제를 고쳤습니다. |
 
 ---
 
@@ -141,9 +80,16 @@ Android·웹 개발 경험을 바탕으로 화면과 API가 기획한 흐름대�
 
 ## Background
 
-부산참여연대에서 의회·예산 자료를 검토하고 시민 제보를 쟁점으로 정리했습니다.
-이후 SSAFY에서 소프트웨어 기획과 Android·웹 구현을 경험했습니다.
-자료를 읽고 기준을 세우는 경험에 개발 경험을 더해, 팀이 실행할 수 있는 기획을 만드는 PM을 지향합니다.
+국립한국해양대학교 동아시아학과에서 국제지역학을 공부했습니다. 2021년 5월부터 2025년 2월까지 부산참여연대 지방자치본부 간사와 팀장으로 일하며 부산 16개 구·군의회 규정을 대조하고 시민들이 직접 의회를 모니터링할 수 있도록 교육했습니다.
+
+이후 SSAFY에서 소프트웨어를 개발하고 신세계 FNDA에서 매장을 찾는 고객을 조사했습니다. 부산이음길에서는 인터뷰에서 들은 이동 조건을 길안내에 반영했고, 이보쇼에서는 장보기 설문에서 발견한 어려움을 상품을 보며 질문할 수 있는 기능으로 옮겼습니다.
+
+## 교육
+
+| 과정 | 기간 · 이수 | 배운 내용과 적용 |
+| --- | --- | --- |
+| 신세계 Future & Dream Academy(FNDA) 2기 · 부산대 과정 | 2026.09~2026.12 · 400시간 수료 | 리테일 데이터 분석과 고객 조사, 매장 경험 기획을 공부했습니다. 1차 프로젝트에서는 고래잇 세이프 카트를 제안했고, 2차에서는 이보쇼를 Android 시제품으로 만들었습니다. |
+| 삼성청년SW·AI아카데미(SSAFY) | 2025.07~2026.06 · 1,628시간 수료 | 1학기에 코딩·알고리즘을 828시간, 2학기에 SW·AI 프로젝트를 800시간 이수했습니다. 팀 프로젝트에서 웹·Android 화면을 구현하고 API를 연동했습니다. |
 
 <details>
   <summary><strong>Technical Background</strong></summary>
